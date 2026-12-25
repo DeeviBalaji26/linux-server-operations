@@ -1,0 +1,33 @@
+===== SYSTEM LOG SUMMARY =====
+Date: Fri Dec 25 08:53:28 PM UTC 2026
+
+===== LOG STATISTICS =====
+Error and critical log lines: 34
+Warning log lines: 382
+
+===== RECENT ERRORS =====
+Dec 25 11:58:05 boss kernel: ACPI BIOS Error (bug): Failure creating named object [\GPLD], AE_ALREADY_EXISTS (20220331/dswload2-326)
+Dec 25 11:58:05 boss kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20220331/psobject-220)
+Dec 25 11:58:05 boss kernel: ACPI BIOS Error (bug): Failure creating named object [\GUPC], AE_ALREADY_EXISTS (20220331/dswload2-326)
+Dec 25 11:58:05 boss kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20220331/psobject-220)
+Dec 25 11:58:05 boss kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS07.FCAM], AE_ALREADY_EXISTS (20220331/dswload2-326)
+Dec 25 11:58:05 boss kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20220331/psobject-220)
+Dec 25 11:58:05 boss kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS08._UPC], AE_ALREADY_EXISTS (20220331/dswload2-326)
+Dec 25 11:58:05 boss kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20220331/psobject-220)
+Dec 25 11:58:05 boss kernel: ACPI BIOS Error (bug): Failure creating named object [\_SB.PC00.XHCI.RHUB.HS08._PLD], AE_ALREADY_EXISTS (20220331/dswload2-326)
+Dec 25 11:58:05 boss kernel: ACPI Error: AE_ALREADY_EXISTS, During name lookup/catalog (20220331/psobject-220)
+
+===== RECENT WARNINGS =====
+Dec 25 11:58:05 boss kernel: ENERGY_PERF_BIAS: Set to 'normal', was 'performance'
+Dec 25 11:58:05 boss kernel: pnp 00:02: disabling [mem 0xc0000000-0xcfffffff] because it overlaps 0000:00:02.0 BAR 9 [mem 0x00000000-0xdfffffff 64bit pref]
+Dec 25 11:58:05 boss kernel: hpet_acpi_add: no address or irqs in _CRS
+Dec 25 11:58:05 boss kernel: i8042: PNP: PS/2 appears to have AUX port disabled, if this is incorrect please boot with i8042.nopnp
+Dec 25 11:58:05 boss systemd[1]: Configuration file /etc/systemd/system/varnika-keyboard.service is marked executable. Please remove executable permission bits. Proceeding anyway.
+Dec 25 11:58:05 boss kernel: device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+Dec 25 11:58:05 boss systemd[1]: systemd-modules-load.service: Failed with result 'exit-code'.
+Dec 25 11:58:05 boss kernel: intel-hid INTC1070:00: failed to enable HID power button
+Dec 25 11:58:06 boss systemd[1]: systemd-modules-load.service: Failed with result 'exit-code'.
+Dec 25 11:58:06 boss systemd[1]: systemd-modules-load.service: Failed with result 'exit-code'.
+
+===== END OF REPORT =====
+-----
