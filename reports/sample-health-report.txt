@@ -1,0 +1,31 @@
+=== System Health Report ===
+Date: Fri Dec 25 08:26:48 PM UTC 2026
+Hostname: boss
+
+=== System Uptime ===
+ 20:26:48 up  8:28,  1 user,  load average: 0.24, 0.25, 0.21
+
+=== CPU Information ===
+top - 20:26:48 up  8:28,  1 user,  load average: 0.24, 0.25, 0.21
+Tasks: 233 total,   1 running, 232 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.5 us, 12.5 sy,  0.0 ni, 75.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7678.6 total,   1574.8 free,   4283.6 used,   2692.9 buff/cache     
+MiB Swap:    977.0 total,    977.0 free,      0.0 used.   3395.0 avail Mem 
+
+=== Memory Usage ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       4.2Gi       1.5Gi       600Mi       2.6Gi       3.3Gi
+Swap:          976Mi          0B       976Mi
+
+=== Disc Usage ===
+Filesystem      Size  Used Avail Use% Mounted on
+udev            3.8G     0  3.8G   0% /dev
+tmpfs           768M  1.8M  767M   1% /run
+/dev/nvme0n1p5   48G   11G   36G  23% /
+tmpfs           3.8G     0  3.8G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+/dev/nvme0n1p1  511M   72M  440M  15% /boot/efi
+tmpfs           768M   64K  768M   1% /run/user/1000
+
+End of the report
+----
