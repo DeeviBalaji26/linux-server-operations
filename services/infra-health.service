@@ -1,0 +1,15 @@
+[Unit]
+Description=Infrastructure Health Monitoring Service
+
+[Service]
+Type=oneshot
+User=ops01
+Group=lab_ops
+ExecStart=/usr/local/bin/health-check.sh
+StandardOutput=append:/srv/infra-lab/reports/health-report.txt
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
+
+
