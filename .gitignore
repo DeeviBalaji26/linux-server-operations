@@ -1,0 +1,28 @@
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Runtime logs
+*.log
+
+# Generated monitoring reports
+/reports/health-report.txt
+/reports/disk-report.txt
+/reports/log-summary.txt
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
